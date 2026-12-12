@@ -13,13 +13,15 @@ I'm a Computer Engineering student at the Faculty of Computer Science (FILKOM), 
 ## Tools & Technologies
 
 - **Languages:** C++, Python, Java
-- **Tools:** Git, GitHub, VS Code, Logisim
+- **Tools:** Git, GitHub, VS Code, Logisim, Figma, Antigravity
 
 ## What I've Been Working On
 
 - Object-oriented programming in C++ (classes, objects, and encapsulation)
 - Digital logic design, such as sequence counters in Logisim
 - Wiring and controlling a four-motor robot with ESP32
+- build a tool to note a expence tracker with python language
+- build a reusable login page template that can be used on any website.
 
 ## Goals
 
